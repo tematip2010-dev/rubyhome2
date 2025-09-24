@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RubyHome - Luxury Real Estate</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="/" class="logo" tabindex="0">
+                    <img src="assets/img/logo.svg" alt="RubyHome logo" class="logo__img">
+                </a>
+                <div class="header__right">
+                    <nav class="nav">
+                        <ul class="nav__list">
+                            <li class="nav__item">
+                                <a href="/" class="nav__link active" tabindex="0">Home</a>
+                            </li>
+                            <li class="nav__item">
+                                <a href="/properties" class="nav__link" tabindex="0">Properties</a>
+                            </li>
+                            <li class="nav__item">
+                                <a href="/about" class="nav__link" tabindex="0">About us</a>
+                            </li>
+                            <li class="nav__item">
+                                <a href="/reviews" class="nav__link" tabindex="0">Reviews</a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <a href="/contact" class="button header__button" tabindex="0" aria-label="Contact Us">Contact us</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero__inner">
+                    <div class="hero__content">
+                        <h1 class="hero__title">Find the perfect place to stay with your family</h1>
+                        <p class="hero__subtitle">Buying a home is a life-changing experience, so shouldn't your real estate agent be a life changer</p>
+                        <a href="#" class="button hero__button magnetic-btn" tabindex="0" aria-label="Leave request">Leave request</a>
+                    </div>
+                    <div class="hero__image-wrapper">
+                        <picture>
+                            <source 
+                                srcset="assets/img/hero-768.webp 768w, 
+                                        assets/img/hero-1024.webp 1024w, 
+                                        assets/img/hero.webp 1200w" 
+                                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 540px" 
+                                type="image/webp">
+                            <source 
+                                srcset="assets/img/hero-768.jpg 768w, 
+                                        assets/img/hero-1024.jpg 1024w, 
+                                        assets/img/hero.jpg 1200w" 
+                                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 540px">
+                            <img src="assets/img/hero.jpg" alt="Perfect home for your family" class="hero__image" width="540" height="400" id="hero-tilt-image" tabindex="0" aria-label="Главное изображение: идеальный дом для вашей семьи">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="partners" id="partners">
+            <div class="container">
+                <h2 class="partners__title" data-aos="fade-up">Our Partners</h2>
+                <div class="partners__list" data-aos="fade-up" data-aos-delay="200">
+                    <div class="partners__item" data-aos="fade-up" data-aos-delay="100">
+                        <picture>
+                            <source srcset="assets/img/1.webp" type="image/webp">
+                            <img src="assets/img/1.png" alt="Partner 1" class="partners__logo" width="200" height="50" loading="lazy">
+                        </picture>
+                    </div>
+                    <div class="partners__item" data-aos="fade-up" data-aos-delay="200">
+                        <picture>
+                            <source srcset="assets/img/2.webp" type="image/webp">
+                            <img src="assets/img/2.png" alt="Partner 2" class="partners__logo" width="200" height="50" loading="lazy">
+                        </picture>
+                    </div>
+                    <div class="partners__item" data-aos="fade-up" data-aos-delay="300">
+                        <picture>
+                            <source srcset="assets/img/3.webp" type="image/webp">
+                            <img src="assets/img/3.png" alt="Partner 3" class="partners__logo" width="200" height="50" loading="lazy">
+                        </picture>
+                    </div>
+                    <div class="partners__item" data-aos="fade-up" data-aos-delay="400">
+                        <picture>
+                            <source srcset="assets/img/4.webp" type="image/webp">
+                            <img src="assets/img/4.png" alt="Partner 4" class="partners__logo" width="200" height="50" loading="lazy">
+                        </picture>
+                    </div>
+                    <div class="partners__item" data-aos="fade-up" data-aos-delay="500">
+                        <picture>
+                            <source srcset="assets/img/5.webp" type="image/webp">
+                            <img src="assets/img/5.png" alt="Partner 5" class="partners__logo" width="200" height="50" loading="lazy">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="properties" id="properties">
+            <div class="container">
+                <h2 class="properties__title" data-aos="fade-up">Popular Properties</h2>
+                <div class="properties__grid" data-aos="fade-up" data-aos-delay="200">
+                    <div class="property-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="property-card__image-wrapper">
+                            <picture>
+                                <source 
+                                    srcset="assets/img/house1-768.webp 768w, 
+                                            assets/img/house1.webp 1200w" 
+                                    sizes="(max-width: 768px) 100vw, 400px" 
+                                    type="image/webp">
+                                <source 
+                                    srcset="assets/img/house1-768.jpg 768w, 
+                                            assets/img/house1.jpg 1200w" 
+                                    sizes="(max-width: 768px) 100vw, 400px">
+                                <img src="assets/img/house1.jpg" alt="Capital hill residence" class="property-card__image" width="400" height="300" loading="lazy">
+                            </picture>
+                        </div>
+                        <div class="property-card__content">
+                            <h3 class="property-card__title">Capital hill residence</h3>
+                            <div class="property-card__location">
+                                <img src="assets/icons/pin.svg" alt="Location" class="property-card__location-icon">
+                                <span class="property-card__location-text">East London</span>
+                            </div>
+                            <div class="property-card__features">
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/bedroom.svg" alt="Bedrooms" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">6</span>
+                                </div>
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/kitchen.svg" alt="Kitchens" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">2</span>
+                                </div>
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/bathroom.svg" alt="Bathrooms" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">3</span>
+                                </div>
+                            </div>
+                            <div class="property-card__footer">
+                                <span class="property-card__price">$5527.00</span>
+                                <a href="#" class="property-card__button" tabindex="0" aria-label="Leave request for Capital hill residence">Leave request</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="property-card__image-wrapper">
+                            <picture>
+                                <source srcset="assets/img/house2.webp" type="image/webp">
+                                <img src="assets/img/house2.jpg" alt="Picket Fence Realty" class="property-card__image" width="400" height="300" loading="lazy">
+                            </picture>
+                        </div>
+                        <div class="property-card__content">
+                            <h3 class="property-card__title">Picket Fence Realty</h3>
+                            <div class="property-card__location">
+                                <img src="assets/icons/pin.svg" alt="Location" class="property-card__location-icon">
+                                <span class="property-card__location-text">East London</span>
+                            </div>
+                            <div class="property-card__features">
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/bedroom.svg" alt="Bedrooms" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">6</span>
+                                </div>
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/kitchen.svg" alt="Kitchens" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">2</span>
+                                </div>
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/bathroom.svg" alt="Bathrooms" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">3</span>
+                                </div>
+                            </div>
+                            <div class="property-card__footer">
+                                <span class="property-card__price">$6727.00</span>
+                                <a href="#" class="property-card__button" tabindex="0" aria-label="Leave request for Picket Fence Realty">Leave request</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="property-card__image-wrapper">
+                            <picture>
+                                <source srcset="assets/img/house3.webp" type="image/webp">
+                                <img src="assets/img/house3.jpg" alt="Banyon Tree Realty" class="property-card__image" width="400" height="300" loading="lazy">
+                            </picture>
+                        </div>
+                        <div class="property-card__content">
+                            <h3 class="property-card__title">Banyon Tree Realty</h3>
+                            <div class="property-card__location">
+                                <img src="assets/icons/pin.svg" alt="Location" class="property-card__location-icon">
+                                <span class="property-card__location-text">East London</span>
+                            </div>
+                            <div class="property-card__features">
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/bedroom.svg" alt="Bedrooms" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">6</span>
+                                </div>
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/kitchen.svg" alt="Kitchens" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">2</span>
+                                </div>
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/bathroom.svg" alt="Bathrooms" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">3</span>
+                                </div>
+                            </div>
+                            <div class="property-card__footer">
+                                <span class="property-card__price">$4327.00</span>
+                                <a href="#" class="property-card__button" tabindex="0" aria-label="Leave request for Banyon Tree Realty">Leave request</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="property-card__image-wrapper">
+                            <picture>
+                                <source srcset="assets/img/house4.webp" type="image/webp">
+                                <img src="assets/img/house4.jpg" alt="Corsair Real Estate" class="property-card__image" width="400" height="300" loading="lazy">
+                            </picture>
+                        </div>
+                        <div class="property-card__content">
+                            <h3 class="property-card__title">Corsair Real Estate</h3>
+                            <div class="property-card__location">
+                                <img src="assets/icons/pin.svg" alt="Location" class="property-card__location-icon">
+                                <span class="property-card__location-text">East London</span>
+                            </div>
+                            <div class="property-card__features">
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/bedroom.svg" alt="Bedrooms" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">6</span>
+                                </div>
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/kitchen.svg" alt="Kitchens" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">2</span>
+                                </div>
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/bathroom.svg" alt="Bathrooms" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">3</span>
+                                </div>
+                            </div>
+                            <div class="property-card__footer">
+                                <span class="property-card__price">$4427.00</span>
+                                <a href="#" class="property-card__button" tabindex="0" aria-label="Leave request for Corsair Real Estate">Leave request</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-card" data-aos="fade-up" data-aos-delay="500">
+                        <div class="property-card__image-wrapper">
+                            <picture>
+                                <source srcset="assets/img/house5.webp" type="image/webp">
+                                <img src="assets/img/house5.jpg" alt="Sequoia Real Estate" class="property-card__image" width="400" height="300" loading="lazy">
+                            </picture>
+                        </div>
+                        <div class="property-card__content">
+                            <h3 class="property-card__title">Sequoia Real Estate</h3>
+                            <div class="property-card__location">
+                                <img src="assets/icons/pin.svg" alt="Location" class="property-card__location-icon">
+                                <span class="property-card__location-text">East London</span>
+                            </div>
+                            <div class="property-card__features">
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/bedroom.svg" alt="Bedrooms" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">6</span>
+                                </div>
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/kitchen.svg" alt="Kitchens" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">2</span>
+                                </div>
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/bathroom.svg" alt="Bathrooms" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">3</span>
+                                </div>
+                            </div>
+                            <div class="property-card__footer">
+                                <span class="property-card__price">$4527.00</span>
+                                <a href="#" class="property-card__button" tabindex="0" aria-label="Leave request for Sequoia Real Estate">Leave request</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-card" data-aos="fade-up" data-aos-delay="600">
+                        <div class="property-card__image-wrapper">
+                            <picture>
+                                <source srcset="assets/img/house6.webp" type="image/webp">
+                                <img src="assets/img/house6.jpg" alt="Strive Partners Realty" class="property-card__image" width="400" height="300" loading="lazy">
+                            </picture>
+                        </div>
+                        <div class="property-card__content">
+                            <h3 class="property-card__title">Strive Partners Realty</h3>
+                            <div class="property-card__location">
+                                <img src="assets/icons/pin.svg" alt="Location" class="property-card__location-icon">
+                                <span class="property-card__location-text">East London</span>
+                            </div>
+                            <div class="property-card__features">
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/bedroom.svg" alt="Bedrooms" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">6</span>
+                                </div>
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/kitchen.svg" alt="Kitchens" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">2</span>
+                                </div>
+                                <div class="property-card__feature">
+                                    <img src="assets/icons/bathroom.svg" alt="Bathrooms" class="property-card__feature-icon">
+                                    <span class="property-card__feature-text">3</span>
+                                </div>
+                            </div>
+                            <div class="property-card__footer">
+                                <span class="property-card__price">$5527.00</span>
+                                <a href="#" class="property-card__button" tabindex="0" aria-label="Leave request for Strive Partners Realty">Leave request</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="features" id="features">
+            <div class="container">
+                <h2 class="features__title" data-aos="fade-up">Property Featured</h2>
+                <p class="features__description" data-aos="fade-up" data-aos-delay="200">Real estate is a crowded field. But with the number of buyers purchasing homes through real estate agents and brokers growing there's plenty of</p>
+                <div class="features__layout" data-aos="fade-up" data-aos-delay="400">
+                    <div class="features__column features__column--left">
+                        <div class="feature-card" data-aos="fade-right" data-aos-delay="100">
+                            <div class="feature-card__icon-wrapper">
+                                <div class="feature-card__icon-bg"></div>
+                                <div class="feature-card__icon feature-card__icon--security">
+                                    <img src="assets/icons/features/security-icon.svg" alt="Security icon" width="19" height="23">
+                                </div>
+                            </div>
+                            <h3 class="feature-card__title">100% Security</h3>
+                            <p class="feature-card__description">For many of us, buying a home is a dre and one not easily attainable.</p>
+                        </div>
+                        <div class="feature-card" data-aos="fade-right" data-aos-delay="200">
+                            <div class="feature-card__icon-wrapper">
+                                <div class="feature-card__icon-bg"></div>
+                                <div class="feature-card__icon feature-card__icon--air-conditioner">
+                                    <img src="assets/icons/features/air-conditioner.svg" alt="Air conditioner icon" width="22" height="15">
+                                </div>
+                            </div>
+                            <h3 class="feature-card__title">Free air conditioner</h3>
+                            <p class="feature-card__description">For many of us, buying a home is a dre and one not easily attainable.</p>
+                        </div>
+                        <div class="feature-card" data-aos="fade-right" data-aos-delay="300">
+                            <div class="feature-card__icon-wrapper">
+                                <div class="feature-card__icon-bg"></div>
+                                <div class="feature-card__icon feature-card__icon--flower">
+                                    <img src="assets/icons/features/flower-garden.svg" alt="Flower garden icon" width="20" height="20">
+                                </div>
+                            </div>
+                            <h3 class="feature-card__title">Flower garden</h3>
+                            <p class="feature-card__description">For many of us, buying a home is a dre and one not easily attainable.</p>
+                        </div>
+                    </div>
+                    <div class="features__column features__column--center">
+                        <div class="features__image" data-aos="zoom-in" data-aos-delay="400">
+                            <picture>
+                                <source srcset="assets/img/features/building-3561c7.webp" type="image/webp">
+                                <img src="assets/img/features/building-3561c7.png" alt="Modern building" width="362" height="548" loading="lazy" id="featured-parallax-image">
+                            </picture>
+                        </div>
+                    </div>
+                    <div class="features__column features__column--right">
+                        <div class="feature-card" data-aos="fade-left" data-aos-delay="100">
+                            <div class="feature-card__icon-wrapper">
+                                <div class="feature-card__icon-bg"></div>
+                                <div class="feature-card__icon feature-card__icon--parkers">
+                                    <img src="assets/icons/features/parkers-movers.svg" alt="Parkers & movers icon" width="22" height="17">
+                                </div>
+                            </div>
+                            <h3 class="feature-card__title">Parkers & movers</h3>
+                            <p class="feature-card__description">For many of us, buying a home is a dre and one not easily attainable.</p>
+                        </div>
+                        <div class="feature-card" data-aos="fade-left" data-aos-delay="200">
+                            <div class="feature-card__icon-wrapper">
+                                <div class="feature-card__icon-bg"></div>
+                                <div class="feature-card__icon feature-card__icon--furniture">
+                                    <img src="assets/icons/features/rental-furniture.svg" alt="Rental furniture icon" width="24" height="14">
+                                </div>
+                            </div>
+                            <h3 class="feature-card__title">Rental furniture</h3>
+                            <p class="feature-card__description">For many of us, buying a home is a dre and one not easily attainable.</p>
+                        </div>
+                        <div class="feature-card" data-aos="fade-left" data-aos-delay="300">
+                            <div class="feature-card__icon-wrapper">
+                                <div class="feature-card__icon-bg"></div>
+                                <div class="feature-card__icon feature-card__icon--pool">
+                                    <img src="assets/icons/features/swimming-pool.svg" alt="Swimming pool icon" width="28" height="13">
+                                </div>
+                            </div>
+                            <h3 class="feature-card__title">Swimming pool</h3>
+                            <p class="feature-card__description">For many of us, buying a home is a dre and one not easily attainable.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="reviews" id="reviews">
+            <div class="container">
+                <div class="reviews__header" data-aos="fade-up">
+                    <span class="reviews__label">REVIEWS</span>
+                    <h2 class="reviews__title">Our valuable customer says</h2>
+                </div>
+                <div class="swiper reviews-swiper" data-aos="fade-up" data-aos-delay="200">
+                    <div class="swiper-wrapper">
+                        <!-- Testimonial 1 -->
+                        <div class="swiper-slide">
+                            <div class="review-card">
+                                <div class="review-card__quote">
+                                    <img src="assets/icons/quote.svg" alt="Quote" class="review-card__quote-icon">
+                                </div>
+                                <div class="review-card__content">
+                                    <div class="review-card__author">
+                                        <div class="review-card__author-image">
+                                            <picture>
+                                                <source srcset="assets/img/Justin Lee.webp" type="image/webp">
+                                                <img src="assets/img/Justin Lee.png" alt="Justin Lee" width="64" height="64" loading="lazy">
+                                            </picture>
+                                        </div>
+                                        <div class="review-card__author-info">
+                                            <h3 class="review-card__author-name">Justin Lee</h3>
+                                            <p class="review-card__author-position">Products Designer at Ito</p>
+                                        </div>
+                                    </div>
+                                    <p class="review-card__text">A good real estate agent doesn't disappear once the closing IN signed. Buying a bigger home doesn't necessarily mean spendi more money. Been there. Done that. Sold. Bought Bringing It All Together.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Testimonial 2 -->
+                        <div class="swiper-slide">
+                            <div class="review-card">
+                                <div class="review-card__quote">
+                                    <img src="assets/icons/quote.svg" alt="Quote" class="review-card__quote-icon">
+                                </div>
+                                <div class="review-card__content">
+                                    <div class="review-card__author">
+                                        <div class="review-card__author-image">
+                                            <picture>
+                                                <source srcset="assets/img/Angel Cathe.webp" type="image/webp">
+                                                <img src="assets/img/Angel Cathe.png" alt="Angel Cathe" width="64" height="64" loading="lazy">
+                                            </picture>
+                                        </div>
+                                        <div class="review-card__author-info">
+                                            <h3 class="review-card__author-name">Angel Cathe</h3>
+                                            <p class="review-card__author-position">Products Designer at Ito</p>
+                                        </div>
+                                    </div>
+                                    <p class="review-card__text">A good real estate agent doesn't disappear once the closing IN signed. Buying a bigger home doesn't necessarily mean spendi more money. Been there. Done that. Sold. Bought be Bringing It All Together there.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Testimonial 3 -->
+                        <div class="swiper-slide">
+                            <div class="review-card">
+                                <div class="review-card__quote">
+                                    <img src="assets/icons/quote.svg" alt="Quote" class="review-card__quote-icon">
+                                </div>
+                                <div class="review-card__content">
+                                    <div class="review-card__author">
+                                        <div class="review-card__author-image">
+                                            <picture>
+                                                <source srcset="assets/img/Justin Lee.webp" type="image/webp">
+                                                <img src="assets/img/Justin Lee.png" alt="Michael Chen" width="64" height="64" loading="lazy">
+                                            </picture>
+                                        </div>
+                                        <div class="review-card__author-info">
+                                            <h3 class="review-card__author-name">Michael Chen</h3>
+                                            <p class="review-card__author-position">Software Engineer at Google</p>
+                                        </div>
+                                    </div>
+                                    <p class="review-card__text">Working with RubyHome was an absolute pleasure. Their attention to detail and market knowledge helped us find our dream home in record time. The entire process was smooth and stress-free.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Testimonial 4 -->
+                        <div class="swiper-slide">
+                            <div class="review-card">
+                                <div class="review-card__quote">
+                                    <img src="assets/icons/quote.svg" alt="Quote" class="review-card__quote-icon">
+                                </div>
+                                <div class="review-card__content">
+                                    <div class="review-card__author">
+                                        <div class="review-card__author-image">
+                                            <picture>
+                                                <source srcset="assets/img/Angel Cathe.webp" type="image/webp">
+                                                <img src="assets/img/Angel Cathe.png" alt="Sarah Johnson" width="64" height="64" loading="lazy">
+                                            </picture>
+                                        </div>
+                                        <div class="review-card__author-info">
+                                            <h3 class="review-card__author-name">Sarah Johnson</h3>
+                                            <p class="review-card__author-position">Marketing Director at Airbnb</p>
+                                        </div>
+                                    </div>
+                                    <p class="review-card__text">I was impressed by RubyHome's professionalism and expertise. They guided me through every step of selling my property and got me a price well above my expectations. Highly recommended!</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Testimonial 5 -->
+                        <div class="swiper-slide">
+                            <div class="review-card">
+                                <div class="review-card__quote">
+                                    <img src="assets/icons/quote.svg" alt="Quote" class="review-card__quote-icon">
+                                </div>
+                                <div class="review-card__content">
+                                    <div class="review-card__author">
+                                        <div class="review-card__author-image">
+                                            <picture>
+                                                <source srcset="assets/img/Justin Lee.webp" type="image/webp">
+                                                <img src="assets/img/Justin Lee.png" alt="David Rodriguez" width="64" height="64" loading="lazy">
+                                            </picture>
+                                        </div>
+                                        <div class="review-card__author-info">
+                                            <h3 class="review-card__author-name">David Rodriguez</h3>
+                                            <p class="review-card__author-position">Investment Banker at Morgan Stanley</p>
+                                        </div>
+                                    </div>
+                                    <p class="review-card__text">RubyHome's team went above and beyond to help us find the perfect investment property. Their market analysis was spot-on and their negotiation skills saved us thousands. We'll definitely use them again.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Testimonial 6 -->
+                        <div class="swiper-slide">
+                            <div class="review-card">
+                                <div class="review-card__quote">
+                                    <img src="assets/icons/quote.svg" alt="Quote" class="review-card__quote-icon">
+                                </div>
+                                <div class="review-card__content">
+                                    <div class="review-card__author">
+                                        <div class="review-card__author-image">
+                                            <picture>
+                                                <source srcset="assets/img/Angel Cathe.webp" type="image/webp">
+                                                <img src="assets/img/Angel Cathe.png" alt="Emily Taylor" width="64" height="64" loading="lazy">
+                                            </picture>
+                                        </div>
+                                        <div class="review-card__author-info">
+                                            <h3 class="review-card__author-name">Emily Taylor</h3>
+                                            <p class="review-card__author-position">Teacher at Lincoln High School</p>
+                                        </div>
+                                    </div>
+                                    <p class="review-card__text">As first-time homebuyers, we were nervous about the process, but RubyHome made it incredibly easy. They were patient, informative, and found us a home that checked all our boxes within our budget.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Testimonial 7 -->
+                        <div class="swiper-slide">
+                            <div class="review-card">
+                                <div class="review-card__quote">
+                                    <img src="assets/icons/quote.svg" alt="Quote" class="review-card__quote-icon">
+                                </div>
+                                <div class="review-card__content">
+                                    <div class="review-card__author">
+                                        <div class="review-card__author-image">
+                                            <picture>
+                                                <source srcset="assets/img/Justin Lee.webp" type="image/webp">
+                                                <img src="assets/img/Justin Lee.png" alt="Robert Wilson" width="64" height="64" loading="lazy">
+                                            </picture>
+                                        </div>
+                                        <div class="review-card__author-info">
+                                            <h3 class="review-card__author-name">Robert Wilson</h3>
+                                            <p class="review-card__author-position">CEO at Wilson Enterprises</p>
+                                        </div>
+                                    </div>
+                                    <p class="review-card__text">RubyHome's expertise in luxury properties is unmatched. They understood exactly what we were looking for and showed us only properties that met our criteria. The transaction was seamless from start to finish.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Testimonial 8 -->
+                        <div class="swiper-slide">
+                            <div class="review-card">
+                                <div class="review-card__quote">
+                                    <img src="assets/icons/quote.svg" alt="Quote" class="review-card__quote-icon">
+                                </div>
+                                <div class="review-card__content">
+                                    <div class="review-card__author">
+                                        <div class="review-card__author-image">
+                                            <picture>
+                                                <source srcset="assets/img/Angel Cathe.webp" type="image/webp">
+                                                <img src="assets/img/Angel Cathe.png" alt="Jennifer Lopez" width="64" height="64" loading="lazy">
+                                            </picture>
+                                        </div>
+                                        <div class="review-card__author-info">
+                                            <h3 class="review-card__author-name">Jennifer Lopez</h3>
+                                            <p class="review-card__author-position">Interior Designer at Modern Spaces</p>
+                                        </div>
+                                    </div>
+                                    <p class="review-card__text">I've worked with many real estate agencies over the years, but RubyHome stands out for their integrity and commitment to client satisfaction. They're not just trying to close a deal; they truly care about finding the right home for you.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Pagination bullets -->
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+        <section class="cta" id="cta" aria-label="Subscribe for updates">
+            <div class="container">
+                <div class="cta__inner" role="region" data-aos="fade-up">
+                    <h2 class="cta__title">Get listed your home as a owner</h2>
+                    <p class="cta__subtitle">Here is a list of the greatest real estate company slogans of all-time. These catchy slogans are followed by the Greatest Real Estate.</p>
+                    <form class="cta__form" id="subscribe-form" novalidate data-aos="fade-up" data-aos-delay="200">
+                        <label class="visually-hidden" for="subscribe-email">Email address</label>
+                        <input
+                            type="email"
+                            id="subscribe-email"
+                            class="cta__input"
+                            name="email"
+                            placeholder="Enter email address"
+                            autocomplete="email"
+                            aria-required="true"
+                            aria-describedby="email-error"
+                            tabindex="0"
+                        >
+                        <button type="submit" class="cta__button" aria-label="Subscribe" tabindex="0">Subscribe</button>
+                        <span class="cta__error" id="email-error" role="alert" aria-live="polite"></span>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <p class="footer__copyright" tabindex="0" aria-label="Copyright 2025 RubyHome">
+                © 2025 RubyHome. All rights reserved
+            </p>
+        </div>
+    </footer>
+    <!-- Modal: Leave request -->
+    <div class="modal" id="request-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="request-modal-title">
+        <div class="modal__overlay" data-close="overlay"></div>
+        <div class="modal__dialog" role="document">
+            <button class="modal__close" type="button" aria-label="Close modal" data-close>
+                <span class="modal__close-hit" aria-hidden="true"></span>
+                <img src="assets/icons/close.svg" alt="" class="modal__close-icon" width="14" height="14">
+            </button>
+            <h2 class="modal__title" id="request-modal-title">Leave a request and we will call you soon</h2>
+            <form class="modal-form" id="request-form" novalidate>
+                <div class="modal-form__field">
+                    <label class="modal-form__label" for="req-name">Enter name</label>
+                    <input id="req-name" name="name" class="modal-form__input" type="text" placeholder="Example: Mark" autocomplete="name" required>
+                    <span class="modal-form__error" id="req-name-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="modal-form__field">
+                    <label class="modal-form__label" for="req-phone">Enter phone</label>
+                    <input id="req-phone" name="phone" class="modal-form__input" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" required inputmode="tel">
+                    <span class="modal-form__error" id="req-phone-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="modal-form__field">
+                    <label class="modal-form__label" for="req-email">Enter email address</label>
+                    <input id="req-email" name="email" class="modal-form__input" type="email" placeholder="email@example.com" autocomplete="email">
+                    <span class="modal-form__error" id="req-email-error" role="alert" aria-live="polite"></span>
+                </div>
+                <fieldset class="modal-form__choices">
+                    <legend class="modal-form__legend">I want to</legend>
+                    <div class="modal-form__choice-list" role="radiogroup" aria-label="I want to">
+                        <label class="modal-form__choice">
+                            <input type="radio" name="intent" value="buy" checked>
+                            <span>Buy</span>
+                        </label>
+                        <label class="modal-form__choice">
+                            <input type="radio" name="intent" value="rent">
+                            <span>Rent</span>
+                        </label>
+                        <label class="modal-form__choice">
+                            <input type="radio" name="intent" value="sell">
+                            <span>Sell</span>
+                        </label>
+                    </div>
+                </fieldset>
+                <div class="modal-form__consent">
+                    <label class="modal-form__consent-label">
+                        <input type="checkbox" name="consent" required>
+                        <span>I agree to <a href="/privacy" class="modal-form__link">Privacy Policy</a></span>
+                    </label>
+                    <span class="modal-form__error" id="req-consent-error" role="alert" aria-live="polite"></span>
+                </div>
+                <button type="submit" class="modal-form__submit">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal: Success message -->
+    <div class="modal modal--success" id="success-modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal__overlay" data-close="overlay"></div>
+        <div class="modal__dialog modal__dialog--success" role="document">
+            <button class="modal__close" type="button" aria-label="Close success" data-close>
+                <span class="modal__close-hit" aria-hidden="true"></span>
+                <img src="assets/icons/close.svg" alt="" class="modal__close-icon" width="14" height="14">
+            </button>
+            <p class="modal-success__text">Your request has been sent</p>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

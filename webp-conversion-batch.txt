@@ -1,0 +1,57 @@
+﻿# WebP Conversion Batch List
+# Copy this list and use it with online conversion tools
+
+Source: hero.jpg
+  -> hero.webp (resize to 540px width)
+  -> hero-768.webp (resize to 768px width)
+  -> hero-1024.webp (resize to 1024px width)
+
+Source: 1.png
+  -> 1.webp (resize to 200px width)
+
+Source: 2.png
+  -> 2.webp (resize to 200px width)
+
+Source: 3.png
+  -> 3.webp (resize to 200px width)
+
+Source: 4.png
+  -> 4.webp (resize to 200px width)
+
+Source: 5.png
+  -> 5.webp (resize to 200px width)
+
+Source: house1.jpg
+  -> house1.webp (resize to 360px width)
+  -> house1-768.webp (resize to 768px width)
+
+Source: house2.jpg
+  -> house2.webp (resize to 360px width)
+  -> house2-768.webp (resize to 768px width)
+
+Source: house3.jpg
+  -> house3.webp (resize to 360px width)
+  -> house3-768.webp (resize to 768px width)
+
+Source: house4.jpg
+  -> house4.webp (resize to 360px width)
+  -> house4-768.webp (resize to 768px width)
+
+Source: house5.jpg
+  -> house5.webp (resize to 360px width)
+  -> house5-768.webp (resize to 768px width)
+
+Source: house6.jpg
+  -> house6.webp (resize to 360px width)
+  -> house6-768.webp (resize to 768px width)
+
+Source: features\building-3561c7.png
+  -> features\building-3561c7.webp (resize to 362px width)
+
+Source: Justin Lee.png
+  -> Justin Lee.webp (resize to 64px width)
+
+Source: Angel Cathe.png
+  -> Angel Cathe.webp (resize to 64px width)
+
+
