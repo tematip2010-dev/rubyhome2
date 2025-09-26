@@ -1,4 +1,19 @@
 /* Base styles */
+/**
+ * Глобальные CSS переменные для цветовой схемы, теней, скруглений и анимаций.
+ * Используются для унификации стилей и упрощения поддержки темы оформления.
+ * 
+ * --color-primary: основной фирменный цвет (красный).
+ * --color-primary-hover: основной цвет при наведении.
+ * --color-secondary: дополнительный акцентный цвет (оранжевый).
+ * --color-text: основной цвет текста.
+ * --color-text-light: вторичный цвет текста.
+ * --color-white: белый цвет для фона и элементов.
+ * --color-bg-light: светлый фон для секций.
+ * --transition: стандартная анимация для интерактивных элементов.
+ * --box-shadow: стандартная тень для карточек и панелей.
+ * --border-radius: стандартное скругление углов.
+ */
 :root {
     --color-primary: #BF3448;
     --color-primary-hover: #a52c3d;
@@ -22,6 +37,7 @@ body {
     font-family: 'Inter', sans-serif;
     color: var(--color-text);
     line-height: 1.6;
+    background-color: var(--color-white);
 }
 
 .container {
@@ -134,20 +150,20 @@ body {
 }
 
 .header__button {
-    background-color: #2E6EFF;
+    background-color: var(--color-primary);
     padding: 15px 30px;
 }
 
 .header__button:hover,
 .header__button:focus {
-    background-color: #2760e0;
-    box-shadow: 0 4px 8px rgba(46, 110, 255, 0.2);
+    background-color: var(--color-primary-hover);
+    box-shadow: 0 4px 8px rgba(191, 52, 72, 0.2);
 }
 
 .hero__button:hover,
 .hero__button:focus {
-    background-color: #2760e0;
-    box-shadow: 0 4px 8px rgba(46, 110, 255, 0.2);
+    background-color: var(--color-primary-hover);
+    box-shadow: 0 4px 8px rgba(191, 52, 72, 0.2);
 }
 
 /* Hero section styles */
@@ -189,7 +205,7 @@ body {
 .hero__button {
     padding: 15px 30px;
     font-size: 18px;
-    background-color: #2E6EFF;
+    background-color: var(--color-primary);
 }
 
 .hero__image-wrapper {
@@ -509,7 +525,7 @@ body {
     align-items: center;
     justify-content: center;
     padding: 10px 20px;
-    background-color: #2E6EFF;
+    background-color: var(--color-primary);
     color: #FFFFFF;
     font-size: 16px;
     font-weight: 500;
@@ -520,7 +536,7 @@ body {
 
 .property-card__button:hover,
 .property-card__button:focus {
-    background-color: #2760e0;
+    background-color: var(--color-primary-hover);
     transform: translateY(-2px);
 }
 
@@ -1046,9 +1062,6 @@ body {
     flex-direction: column;
 }
 
-.review-card:hover {
-    /* No hover effects as requested */
-}
 
 .review-card__quote {
     position: absolute;
@@ -1134,7 +1147,7 @@ body {
 }
 
 .swiper-pagination-bullet-active {
-    background-color: #2E6EFF;
+    background-color: var(--color-primary);
     width: 20px;
     border-radius: 5px;
 }
@@ -1273,8 +1286,8 @@ input[type="button"]:focus-visible,
 a.button:hover,
 a.button:focus-visible {
     background-color: #ffffff;
-    color: #2E6EFF;
-    border-color: #2E6EFF;
+    color: var(--color-primary);
+    border-color: var(--color-primary);
     transform: scale(1.1);
     outline: none;
 }
@@ -1355,7 +1368,7 @@ a.button:focus-visible {
     height: 56px;
     padding: 16px 40px;
     border-radius: 8px;
-    background-color: #2E6EFF;
+    background-color: var(--color-primary);
     color: #FFFFFF;
     border: none;
     font-size: 16px;
@@ -1364,7 +1377,7 @@ a.button:focus-visible {
 }
 
 .cta__button:hover,
-.cta__button:focus { background-color: #2760e0; }
+.cta__button:focus { background-color: var(--color-primary-hover); }
 
 .cta__error {
     position: absolute;
@@ -1528,8 +1541,8 @@ a.button:focus-visible {
 }
 
 .modal-form__input:focus {
-    border-color: #2E6EFF;
-    box-shadow: 0 0 0 3px rgba(46,110,255,0.15);
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(191, 52, 72, 0.15);
 }
 
 .modal-form__error { color: #E85656; font-size: 14px; margin-top: 6px; min-height: 18px; }
@@ -1556,15 +1569,15 @@ a.button:focus-visible {
 }
 
 .modal-form__choice input:checked + span {
-    background: #2E6EFF;
+    background: var(--color-primary);
     color: #fff;
-    border-color: #2E6EFF;
+    border-color: var(--color-primary);
 }
 
 .modal-form__consent { display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #030A1B; }
 .modal-form__consent-label { display: flex; align-items: center; gap: 10px; font-size: 14px; }
 .modal-form__consent input { width: 18px; height: 18px; }
-.modal-form__link { color: #2E6EFF; text-decoration: underline; }
+.modal-form__link { color: var(--color-primary); text-decoration: underline; }
 
 .modal-form__submit {
     margin-top: 8px;
@@ -1573,7 +1586,7 @@ a.button:focus-visible {
     justify-content: center;
     width: 100%;
     padding: 16px 24px;
-    background: #2E6EFF;
+    background: var(--color-primary);
     color: #fff;
     border: none;
     border-radius: 8px;
@@ -1583,7 +1596,7 @@ a.button:focus-visible {
     transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.modal-form__submit:hover, .modal-form__submit:focus { background: #2760e0; }
+.modal-form__submit:hover, .modal-form__submit:focus { background: var(--color-primary-hover); }
 
 .modal-success__text { font-size: 22px; font-weight: 700; color: #030A1B; text-align: center; }
 
@@ -1629,8 +1642,8 @@ input[type="button"]:focus-visible,
 a.button:hover,
 a.button:focus-visible {
     background-color: #ffffff;
-    color: #2E6EFF;
-    border-color: #2E6EFF;
+    color: var(--color-primary);
+    border-color: var(--color-primary);
     transform: scale(1.1);
     outline: none;
 }
@@ -1639,8 +1652,8 @@ a.button:focus-visible {
 .cta__button:hover,
 .cta__button:focus-visible {
     background-color: #ffffff;
-    color: #2E6EFF;
-    border: 1px solid #2E6EFF;
+    color: var(--color-primary);
+    border: 1px solid var(--color-primary);
     transform: scale(1.1) translateX(-5px);
     outline: none;
 }
@@ -1652,7 +1665,7 @@ a.button:focus-visible {
     z-index: 1;
 }
 .magnetic-btn.is-magnetic {
-    box-shadow: 0 8px 24px rgba(46,110,255,0.15);
+    box-shadow: 0 8px 24px rgba(191, 52, 72, 0.15);
 }
 
 /* Enhanced focus styles for accessibility */
